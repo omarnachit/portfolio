@@ -22,7 +22,8 @@ function Navbar() {
 
   const links = [
     { href: "#about", label: "A propos" },
-    { href: "#skills", label: "Skills" },
+    { href: "#skills", label: "Competences" },
+    { href: "#certificates", label: "Certificats" },
     { href: "#projects", label: "Projets" },
     { href: "#contact", label: "Contact" },
   ];
@@ -31,7 +32,7 @@ function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-zinc-200/80 bg-white/75 backdrop-blur-xl dark:border-zinc-800 dark:bg-zinc-950/70">
       <nav className="section-container flex h-16 items-center justify-between">
         <a href="#hero" className="text-lg font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
-          Portfolio France
+          Omar Nachit
         </a>
 
         <div className="hidden items-center gap-6 md:flex">

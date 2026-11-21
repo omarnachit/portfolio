@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 
 function About() {
   const points = [
-    "Formation ISTA en developpement web full stack",
-    "2 ans d'experience en integration, API et bases de donnees",
-    "Focus sur la qualite de code, la performance et l'UX",
-    "Recherche active d'une alternance dans des entreprises en France",
+    "Licence professionnelle CNEA - Université de Nîmes, antenne de Mende (2026-2027)",
+    "DTS Développement Digital option Web Full Stack - OFPPT, Rabat",
+    "Conception front-end, back-end, API REST et bases de données",
+    "Recherche d'un stage de 3 à 6 mois en développement web, à partir d'avril 2027",
   ];
 
   return (
@@ -18,11 +18,16 @@ function About() {
           transition={{ duration: 0.45 }}
           className="glass-card p-8 sm:p-10"
         >
-          <p className="section-kicker">Profil Professionnel</p>
-          <h2 className="section-title">A propos</h2>
+          <p className="section-kicker">Profil professionnel</p>
+          <h2 className="section-title">À propos</h2>
           <p className="mt-5 max-w-4xl leading-relaxed text-zinc-600 dark:text-zinc-300">
-            Je developpe des applications web modernes de bout en bout: interfaces React, API Node/Express et modeles SQL.
-            Mon objectif est de rejoindre une entreprise en France en alternance, avec une contribution immediate sur les livrables front-end et back-end.
+            Je suis étudiant en Licence professionnelle CNEA (Communication numérique
+            et E-activités) à l&apos;Université de Nîmes. Titulaire d&apos;un Diplôme de
+            Technicien Spécialisé en Développement Web Full Stack, je maîtrise la
+            création d&apos;interfaces responsives, le développement front-end et
+            back-end, la conception d&apos;API REST et la gestion de bases de données.
+            Ma formation actuelle me permet aussi de développer mes compétences en
+            UX/UI design, communication numérique et création de sites avec WordPress.
           </p>
 
           <div className="mt-6 grid gap-3 sm:grid-cols-2">

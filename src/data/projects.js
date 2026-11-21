@@ -1,35 +1,35 @@
-﻿export const projects = [
+export const projects = [
   {
     id: 1,
-    title: "E-commerce React",
-    image:
-      "https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&fit=crop&w=1200&q=80",
-    description:
-      "Boutique en ligne avec panier, filtres de produits et tunnel de commande optimisé.",
-    stack: ["React", "Tailwind CSS", "Stripe", "React Router"],
-    github: "https://github.com/votreprofil/ecommerce-react",
-    demo: "https://ecommerce-demo.vercel.app",
-  },
-  {
-    id: 2,
-    title: "Dashboard Admin",
+    title: "Plateforme SaaS de domiciliation",
     image:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
     description:
-      "Interface d'administration avec analytics, gestion des utilisateurs et suivi en temps réel.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Chart.js"],
-    github: "https://github.com/votreprofil/dashboard-admin",
-    demo: "https://dashboard-demo.vercel.app",
+      "Plateforme SaaS destinée à digitaliser la gestion des entreprises, des contrats et des documents administratifs pour les clients et les administrateurs.",
+    stack: ["React.js", "Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    github: "https://github.com/omarnachit/domicilliation.git",
+    demo: "",
+  },
+  {
+    id: 2,
+    title: "Marketplace de services freelance",
+    image:
+      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80",
+    description:
+      "Projet de synthèse mettant en relation des freelances et des clients avec la gestion des utilisateurs, des services et des commandes.",
+    stack: ["React.js", "Laravel", "MySQL", "API REST"],
+    github: "",
+    demo: "",
   },
   {
     id: 3,
-    title: "API Express avec Auth",
+    title: "Portfolio personnel",
     image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
     description:
-      "API REST sécurisée avec authentification JWT, rôles utilisateurs et documentation Swagger.",
-    stack: ["Node.js", "Express", "PostgreSQL", "JWT"],
-    github: "https://github.com/votreprofil/api-express-auth",
-    demo: "https://api-docs-demo.onrender.com",
+      "Portfolio responsive présentant mon profil, mes compétences, mes certifications et mes projets en développement web.",
+    stack: ["React.js", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
+    github: "",
+    demo: "",
   },
 ];
